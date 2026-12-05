@@ -1,0 +1,6 @@
+{
+  "name": "ThinkCode AI",
+  "description": "An AI-powered Socratic coding and study tutor that guides students through programming, computer science, mathematics, binary systems, and academics using progressive hints, concept cards, visual learning, and bilingual English/Hinglish support.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
